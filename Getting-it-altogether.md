@@ -1,2 +1,4 @@
-# Getting it altogether 
+## Problems
+
+### Handling dependencies
 Flink, ONNX, Docker, Kubernetes. 
